@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dadalupendra.nepalibalsansar",
+      "sha256_cert_fingerprints": [
+        "DC:B7:B6:02:44:13:CF:2C:C1:32:5F:3C:DC:E1:99:A2:16:7D:4C:28:DE:E4:B0:35:9E:C0:48:87:7E:F0:6D:4A"
+      ]
+    }
+  }
+]
